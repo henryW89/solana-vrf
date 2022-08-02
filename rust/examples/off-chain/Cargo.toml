@@ -8,6 +8,7 @@ edition = "2021"
 [dependencies]
 anchor-client = "0.25.0"
 anchor-lang = "0.25.0"
+indicatif = "0.17"
 orao-solana-vrf = { path = "../../sdk" }
 rand = "0.7.3"
 solana-cli-config = "1.10"
